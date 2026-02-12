@@ -1,0 +1,7 @@
+Agentic AI and Research Assistants
+
+Agentic AI refers to systems that use multiple agents working together to accomplish tasks, rather than a single chatbot answering one question at a time. In a research assistant, typical roles include a planner (to break down the goal into steps), a search or retrieval agent (to find relevant information), an analyzer (to extract key ideas), and a writer (to produce a final report).
+
+Benefits of this approach include clearer separation of concerns, the ability to use the right tool for each step (e.g., search without LLM, reasoning with LLM), and better observability because each step can be logged and shown to the user.
+
+For demos and teaching, it is important to keep the workflow simple and readable, and to provide guardrails such as always listing sources and clearly stating when no information was found.

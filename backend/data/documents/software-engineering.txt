@@ -1,0 +1,11 @@
+Software Engineering and Agentic AI
+
+Software engineering practices are evolving with the rise of agentic AI systems. Traditional development focused on deterministic programs; agentic systems introduce autonomous agents that can plan, use tools, and adapt to context.
+
+Key considerations for building agentic AI in software engineering:
+- Designing clear agent roles (e.g., planner, executor, critic)
+- Tool integration and function calling
+- Guardrails and safety checks
+- Evaluation and observability of agent behavior
+
+Multi-agent systems in software engineering can automate code review, documentation generation, test planning, and incremental refactoring. The research community is exploring frameworks like LangChain, AutoGen, and CrewAI for orchestrating such agents.
